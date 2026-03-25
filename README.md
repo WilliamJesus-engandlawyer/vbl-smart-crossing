@@ -1,5 +1,5 @@
 # DesafioGameDeveloper-WilliamJesus-
-## 🎮 Explicando o projeto
+## 🎮 Explicando o projeto, documentário sobre a produção clique para assistir tudo resumido.
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=0dJSj97pIyI">
@@ -9,6 +9,15 @@
 
 [Clique aqui para jogar sem abrir o Unity](https://drive.google.com/drive/folders/1RExN778AbatEEJ_cyOzkQ58Qb7ISUW2V?usp=drive_link)
 ----------------
+# Importe o ambiente no Mockoon:
+arquivo é o "vbl-mockoon-environment"
+Abra o Mockoon → File → Open environment
+Selecione vbl-mockoon-environment.json
+Inicie o servidor (porta 3000)
+
+
+
+---------------
 # 🚦 VBL Smart Crossing
 
 > Desafio técnico — Centro Von Braun | Time de Inovação  
