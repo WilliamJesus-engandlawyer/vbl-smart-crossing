@@ -1,5 +1,5 @@
 # DesafioGameDeveloper-WilliamJesus-
-## 🎮 Explicando o projeto, documentário sobre a produção clique para assistir tudo resumido.
+## 🎮 Explicando o projeto, documentário sobre a produção clique para assistir tudo resumido. (CLIQUE na imagem)
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=0dJSj97pIyI">
