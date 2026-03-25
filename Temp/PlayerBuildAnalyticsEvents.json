@@ -1,0 +1,196 @@
+{
+  "player_build_data": [
+    {
+      "type": "playerBuildTimingData",
+      "msg": {
+        "build_event_id": "1b2c3428ef69816419bc44bccc5b6fb4",
+        "build_player": 215553,
+        "preprocess_player": 515,
+        "produce_player_script_assemblies": 57217,
+        "build_scripts_dlls": 72,
+        "writing_asset_files": 75571,
+        "postprocess_built_player": 75218,
+        "node_summary_table": [
+          {
+            "name": "Csc",
+            "duration": 6718
+          },
+          {
+            "name": "Csc",
+            "duration": 14135
+          },
+          {
+            "name": "Csc",
+            "duration": 3532
+          },
+          {
+            "name": "Csc",
+            "duration": 4103
+          },
+          {
+            "name": "Csc",
+            "duration": 774
+          },
+          {
+            "name": "Csc",
+            "duration": 6465
+          },
+          {
+            "name": "Csc",
+            "duration": 9746
+          },
+          {
+            "name": "Csc",
+            "duration": 5477
+          },
+          {
+            "name": "Csc",
+            "duration": 1845
+          },
+          {
+            "name": "Csc",
+            "duration": 677
+          },
+          {
+            "name": "Csc",
+            "duration": 2159
+          },
+          {
+            "name": "Csc",
+            "duration": 6336
+          },
+          {
+            "name": "Csc",
+            "duration": 1018
+          },
+          {
+            "name": "Csc",
+            "duration": 1706
+          },
+          {
+            "name": "Csc",
+            "duration": 687
+          },
+          {
+            "name": "Csc",
+            "duration": 482
+          },
+          {
+            "name": "Csc",
+            "duration": 3806
+          },
+          {
+            "name": "Csc",
+            "duration": 4491
+          },
+          {
+            "name": "Csc",
+            "duration": 1476
+          },
+          {
+            "name": "Csc",
+            "duration": 1998
+          },
+          {
+            "name": "Csc",
+            "duration": 520
+          },
+          {
+            "name": "Csc",
+            "duration": 6350
+          },
+          {
+            "name": "Csc",
+            "duration": 18598
+          },
+          {
+            "name": "Csc",
+            "duration": 1813
+          },
+          {
+            "name": "Csc",
+            "duration": 2875
+          },
+          {
+            "name": "Csc",
+            "duration": 415
+          },
+          {
+            "name": "Csc",
+            "duration": 4134
+          },
+          {
+            "name": "Csc",
+            "duration": 5592
+          },
+          {
+            "name": "Csc",
+            "duration": 1142
+          },
+          {
+            "name": "Csc",
+            "duration": 814
+          },
+          {
+            "name": "Csc",
+            "duration": 581
+          },
+          {
+            "name": "Csc",
+            "duration": 10927
+          },
+          {
+            "name": "Csc",
+            "duration": 3110
+          },
+          {
+            "name": "Csc",
+            "duration": 4311
+          },
+          {
+            "name": "Csc",
+            "duration": 1181
+          },
+          {
+            "name": "Csc",
+            "duration": 536
+          },
+          {
+            "name": "Csc",
+            "duration": 3688
+          },
+          {
+            "name": "Csc",
+            "duration": 4253
+          },
+          {
+            "name": "Csc",
+            "duration": 2151
+          },
+          {
+            "name": "Csc",
+            "duration": 1882
+          },
+          {
+            "name": "Csc",
+            "duration": 1282
+          },
+          {
+            "name": "UnityLinker.exe",
+            "duration": 507
+          }
+        ]
+      },
+      "version": 1
+    },
+    {
+      "type": "unityLinkerData",
+      "msg": {
+        "build_event_id": "1b2c3428ef69816419bc44bccc5b6fb4",
+        "node_executed": true,
+        "option_rule_set": "Copy"
+      },
+      "version": 1
+    }
+  ]
+}
